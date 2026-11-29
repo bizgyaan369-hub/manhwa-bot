@@ -1,11 +1,39 @@
 {
-  "active": ["a", "b", "c", "d"],
-  "next_index": 0,
-  "parts": {"a": 0, "b": 0, "c": 0, "d": 0},
-  "recaps": {"a": "", "b": "", "c": "", "d": ""},
-  "extra_outline": {"a": [], "b": [], "c": [], "d": []},
+  "active": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "next_index": 1,
+  "parts": {
+    "a": 1,
+    "b": 0,
+    "c": 0,
+    "d": 0
+  },
+  "recaps": {
+    "a": "Kang Taejin participates in the public ranking test but receives an 'UNMEASURED' result, leading everyone to label him Rank Zero. His rival Ryu Hanseo publicly humiliates him, and Professor Lee expels him from the academy dorms immediately. Abandoned in the rain, Taejin is approached by a mysterious black Trial Gate that only he can see. The Gate reveals he is the 'Origin' and offers him a trial to gain real power. Taejin enters the gate and faces a Shadow Hound, using his wits and a newly acquired skill 'Eye of the Void' to win. However, the price for this power is the temporary loss of his ability to feel pain. He successfully clears the first trial and experiences a massive stat boost. The part ends with a transformed Taejin returning to the academy gates at dawn to face a shocked Ryu Hanseo.",
+    "b": "",
+    "c": "",
+    "d": ""
+  },
+  "extra_outline": {
+    "a": [],
+    "b": [],
+    "c": [],
+    "d": []
+  },
   "custom_series": {},
   "completed": [],
-  "last_date": null,
-  "history": []
+  "last_date": "2026-11-29",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "series": "a",
+      "part": 1,
+      "title": "ज़ीरो रैंक का उदय: अनमेज़र्ड शक्ति का रहस्य - भाग 1",
+      "video_id": null
+    }
+  ]
 }
