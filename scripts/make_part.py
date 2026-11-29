@@ -366,7 +366,7 @@ def _pollinations_image(prompt, seed):
     models = ["flux", "turbo", "flux", "turbo"]
     last_error = None
     for attempt, model in enumerate(models):
-        wait = 47 - (time.time() - _LAST_POLLINATIONS)
+        wait = 48 - (time.time() - _LAST_POLLINATIONS)
         if wait > 0:
             time.sleep(wait)
         url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:800])
@@ -375,7 +375,6 @@ def _pollinations_image(prompt, seed):
             r = requests.get(url, params={"width": 768, "height": 1024, "seed": seed + attempt,
                                           "nologo": "true", "model": model},
                              headers=headers, timeout=150)
-            _LAST_POLLINATIONS = time.time()
             if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
                 return r.content
             last_error = f"Pollinations HTTP {r.status_code}: {r.text[:120]}"
@@ -412,8 +411,12 @@ def make_images(scenes, series, stage, part):
     hero = series["hero"]
     fails = 0
     for i, s in enumerate(scenes):
-        if time.time() - T0 > CFG["max_minutes"] * 60 * 0.6:
-            raise SystemExit("STOP: images are taking too long")
+        if time.time() - T0 > CFG.get("image_budget_minutes", 285) * 60:
+            log("Time budget for pictures is over - the remaining scenes will reuse the nearest picture")
+            for r_ in scenes[i:]:
+                r_["ok"] = False
+                r_["img"] = f"{WORK}/img{scenes.index(r_):04d}.jpg"
+            break
         path = f"{WORK}/img{i:04d}.jpg"
         prompt = f"{STYLE}. {s['image']}"
         if s["hero"]:
@@ -489,16 +492,29 @@ VOICES = {   # who: (edge voice, pitch, speed change)  - change in config.json "
 VOICES.update({k: tuple(v) for k, v in CFG.get("voices", {}).items()})
 
 
+def _silence(path, seconds=0.5):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+                    "-t", str(seconds), "-c:a", "libmp3lame", "-q:a", "6", path], check=True)
+
+
 def _speak(text, path, who):
+    """Make one spoken piece. Tries the character voice, then the same voice with a plain pitch."""
     voice, pitch, bump = VOICES.get(who, VOICES["narrator"])
     base = int(str(CFG["voice_rate"]).rstrip("%"))
-    for a in range(4):
+    text = re.sub(r"[\"'“”‘’«»(){}\[\]<>*_#~`|\\/@^=+\u2026\u2014\u2013-]+", " ", text)     # quotes/dashes/odd marks can give 'No audio'
+    text = re.sub(r"\s+", " ", text).strip()
+    if not re.search(r"\w", text):                       # nothing readable (only marks) -> short silence
+        _silence(path)
+        return True
+    for a in range(6):
+        p_use = pitch if a < 3 else "+0Hz"
+        r_use = base + bump if a < 3 else base
         try:
-            asyncio.run(_tts(text, path, voice, f"{base + bump:+d}%", pitch))
+            asyncio.run(_tts(text, path, voice, f"{r_use:+d}%", p_use))
             if os.path.getsize(path) > 1000:
                 return True
         except Exception as e:
-            log("Voice problem:", who, str(e)[:120])
+            log("Voice problem:", who, str(e)[:100])
         time.sleep(3 * (a + 1))
     return False
 
@@ -511,7 +527,9 @@ def make_voices(scenes):
         for j, q in enumerate(s["parts"]):
             fp = f"{WORK}/a{i:04d}_{j}.mp3"
             if not _speak(q["text"], fp, q["who"]):
-                raise SystemExit(f"STOP: edge-tts could not make the required {q['who']} voice; refusing to replace it with narrator voice")
+                log("Character voice failed for one line - using the narrator voice for that line only")
+                if not _speak(q["text"], fp, "narrator"):
+                    raise SystemExit("STOP: edge-tts could not make a voice")
             files.append(fp)
         if len(files) == 1:
             shutil.copy(files[0], p)

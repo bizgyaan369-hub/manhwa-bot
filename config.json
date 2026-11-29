@@ -12,5 +12,6 @@
   ],
   "max_minutes": 330,
   "image_sleep": 4,
-  "min_minutes": 20
+  "min_minutes": 20,
+  "image_budget_minutes": 285
 }
