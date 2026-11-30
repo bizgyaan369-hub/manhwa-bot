@@ -5,16 +5,16 @@
     "c",
     "d"
   ],
-  "next_index": 1,
+  "next_index": 2,
   "parts": {
     "a": 1,
-    "b": 0,
+    "b": 1,
     "c": 0,
     "d": 0
   },
   "recaps": {
     "a": "Kang Taejin participates in the public ranking test but receives an 'UNMEASURED' result, leading everyone to label him Rank Zero. His rival Ryu Hanseo publicly humiliates him, and Professor Lee expels him from the academy dorms immediately. Abandoned in the rain, Taejin is approached by a mysterious black Trial Gate that only he can see. The Gate reveals he is the 'Origin' and offers him a trial to gain real power. Taejin enters the gate and faces a Shadow Hound, using his wits and a newly acquired skill 'Eye of the Void' to win. However, the price for this power is the temporary loss of his ability to feel pain. He successfully clears the first trial and experiences a massive stat boost. The part ends with a transformed Taejin returning to the academy gates at dawn to face a shocked Ryu Hanseo.",
-    "b": "",
+    "b": "A second sun appears globally, triggering a 100-day countdown in every settlement. Han Doyun, a low-level scavenger, witnesses the death of his settlement leader during a monster raid. Using his 'Scavenger's Eye' skill, he identifies structural weaknesses to save 200 survivors. Rival leader Baek Mujin arrives to seize control, but Doyun humiliates him by sabotaging his gear using hidden mechanics. Doyun discovers the countdown is a 'Selection Phase' for humanity. The system grants him a temporary leadership title with a high stamina cost. He must now defend the settlement against a Rank E Shadow Beast. The story ends with Doyun facing the beast alone to prove his worth.",
     "c": "",
     "d": ""
   },
@@ -26,13 +26,20 @@
   },
   "custom_series": {},
   "completed": [],
-  "last_date": "2026-11-29",
+  "last_date": "2026-11-30",
   "history": [
     {
       "date": "2026-11-29",
       "series": "a",
       "part": 1,
       "title": "ज़ीरो रैंक का उदय: अनमेज़र्ड शक्ति का रहस्य - भाग 1",
+      "video_id": null
+    },
+    {
+      "date": "2026-11-30",
+      "series": "b",
+      "part": 1,
+      "title": "आख़िरी सवेरा: दो सूरज और सौ दिन का न्याय - भाग 1",
       "video_id": null
     }
   ]
