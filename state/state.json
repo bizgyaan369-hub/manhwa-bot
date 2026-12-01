@@ -5,17 +5,17 @@
     "c",
     "d"
   ],
-  "next_index": 2,
+  "next_index": 3,
   "parts": {
     "a": 1,
     "b": 1,
-    "c": 0,
+    "c": 1,
     "d": 0
   },
   "recaps": {
     "a": "Kang Taejin participates in the public ranking test but receives an 'UNMEASURED' result, leading everyone to label him Rank Zero. His rival Ryu Hanseo publicly humiliates him, and Professor Lee expels him from the academy dorms immediately. Abandoned in the rain, Taejin is approached by a mysterious black Trial Gate that only he can see. The Gate reveals he is the 'Origin' and offers him a trial to gain real power. Taejin enters the gate and faces a Shadow Hound, using his wits and a newly acquired skill 'Eye of the Void' to win. However, the price for this power is the temporary loss of his ability to feel pain. He successfully clears the first trial and experiences a massive stat boost. The part ends with a transformed Taejin returning to the academy gates at dawn to face a shocked Ryu Hanseo.",
     "b": "A second sun appears globally, triggering a 100-day countdown in every settlement. Han Doyun, a low-level scavenger, witnesses the death of his settlement leader during a monster raid. Using his 'Scavenger's Eye' skill, he identifies structural weaknesses to save 200 survivors. Rival leader Baek Mujin arrives to seize control, but Doyun humiliates him by sabotaging his gear using hidden mechanics. Doyun discovers the countdown is a 'Selection Phase' for humanity. The system grants him a temporary leadership title with a high stamina cost. He must now defend the settlement against a Rank E Shadow Beast. The story ends with Doyun facing the beast alone to prove his worth.",
-    "c": "",
+    "c": "Seo Jinwoo is betrayed and killed by his disciple Cho Myeongak but regains consciousness 20 years in the past as a 16-year-old outer disciple. He retains all his future memories and legendary sword techniques but currently possesses a weak, untrained body. He quickly humbles a bully named Baek Rayo by using advanced parrying techniques with a simple wooden sword. Jinwoo uses an ancient breathing method to rapidly increase his Qi to Level 5 in a single night. He discovers that the sect's corruption started much earlier under Elder Gyong. He visits the new recruits to find Myeongak as a child, hoping to change the future. To his absolute horror, the child Myeongak recognizes him and calls him by his full name. Jinwoo realizes that he might not be the only one who has returned from the future. The episode ends with the chilling realization that his mortal enemy is already playing a game he doesn't understand.",
     "d": ""
   },
   "extra_outline": {
@@ -26,7 +26,7 @@
   },
   "custom_series": {},
   "completed": [],
-  "last_date": "2026-11-30",
+  "last_date": "2026-12-02",
   "history": [
     {
       "date": "2026-11-29",
@@ -40,6 +40,13 @@
       "series": "b",
       "part": 1,
       "title": "आख़िरी सवेरा: दो सूरज और सौ दिन का न्याय - भाग 1",
+      "video_id": null
+    },
+    {
+      "date": "2026-12-02",
+      "series": "c",
+      "part": 1,
+      "title": "गद्दार शिष्य के हाथों मौत और 20 साल पहले पुनर्जन्म | भाग 1",
       "video_id": null
     }
   ]
