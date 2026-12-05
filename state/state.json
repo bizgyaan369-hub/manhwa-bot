@@ -5,16 +5,16 @@
     "c",
     "d"
   ],
-  "next_index": 1,
+  "next_index": 2,
   "parts": {
     "a": 2,
-    "b": 1,
+    "b": 2,
     "c": 1,
     "d": 1
   },
   "recaps": {
     "a": "Following his humiliation at the ranking test, Kang Taejin is pulled into the hidden Trial Gate's deadly first challenge. The gate announces a brutal trial where he must survive for ten minutes against relentless waves of Rank E Shadow Stalkers. Utilizing his quick wits and the newly unlocked Phantom Step skill, Taejin slays the Alpha Chimera just as the countdown expires. The gate rewards him with an Iron III rank jump and new combat stats, but immediately enforces its ironclad rule of equivalent exchange. Taejin's senses are entirely extinguished for one hour, leaving him blind, deaf, and numb on the mortal realm's academy grounds. The episode concludes as two bullies sent by Ryu Hanseo attempt to beat the unresponsive Taejin, only to trigger his newly upgraded physique right as his senses violently return.",
-    "b": "A second sun appears globally, triggering a 100-day countdown in every settlement. Han Doyun, a low-level scavenger, witnesses the death of his settlement leader during a monster raid. Using his 'Scavenger's Eye' skill, he identifies structural weaknesses to save 200 survivors. Rival leader Baek Mujin arrives to seize control, but Doyun humiliates him by sabotaging his gear using hidden mechanics. Doyun discovers the countdown is a 'Selection Phase' for humanity. The system grants him a temporary leadership title with a high stamina cost. He must now defend the settlement against a Rank E Shadow Beast. The story ends with Doyun facing the beast alone to prove his worth.",
+    "b": "Han Doyun successfully neutralizes the Rank E Shadow Beast by triggering an industrial trap rather than brute force. When Lee Soyun and Doctor Oh assist him in delivering the final blow, the settlement's countdown clock astonishingly adds twelve bonus hours. Realizing that collective synergy reverses the countdown while authoritarian sacrifice depletes it, Doyun reorganizes Outpost 7 around mutual trust. Baek Mujin attempts to assert dominance and sabotage the settlement's water supply through a hidden spy. Doyun exposes the traitor with his enhanced Scavenger's Eye and rallies the entire outpost to repair the geothermal filter, gaining forty-eight hours of survival buffer. To break Mujin's monopoly on power, Doyun broadcasts the countdown's cooperation secret across all regional radios, instantly triggering a punitive system wave from the Second Sun.",
     "c": "Seo Jinwoo is betrayed and killed by his disciple Cho Myeongak but regains consciousness 20 years in the past as a 16-year-old outer disciple. He retains all his future memories and legendary sword techniques but currently possesses a weak, untrained body. He quickly humbles a bully named Baek Rayo by using advanced parrying techniques with a simple wooden sword. Jinwoo uses an ancient breathing method to rapidly increase his Qi to Level 5 in a single night. He discovers that the sect's corruption started much earlier under Elder Gyong. He visits the new recruits to find Myeongak as a child, hoping to change the future. To his absolute horror, the child Myeongak recognizes him and calls him by his full name. Jinwoo realizes that he might not be the only one who has returned from the future. The episode ends with the chilling realization that his mortal enemy is already playing a game he doesn't understand.",
     "d": "No Yunho publicly challenges the arrogant hero Kim Serin during a ceremony, leading to his brutal expulsion to the mines. A flashback reveals his brother's betrayal and his status as a talentless outcast. In the mines, he meets the disgraced Master Moon, who teaches him the forbidden Void Breath technique. Yunho survives the lethal training, reaching Level 1 and gaining the ability to manipulate the absence of mana. He saves a rebel spy from Count Baek’s guards, catching the eye of Lady Hana. The part ends with Yunho discovering a legendary artifact, the Crown of Ash, while Serin feels an ominous premonition."
   },
@@ -26,7 +26,7 @@
   },
   "custom_series": {},
   "completed": [],
-  "last_date": "2026-12-04",
+  "last_date": "2026-12-05",
   "history": [
     {
       "date": "2026-11-29",
@@ -61,6 +61,13 @@
       "series": "a",
       "part": 2,
       "title": "ज़ीरो रैंक का उदय - भाग 2: मौत का 10 मिनट का ट्रायल",
+      "video_id": null
+    },
+    {
+      "date": "2026-12-05",
+      "series": "b",
+      "part": 2,
+      "title": "आख़िरी सवेरा: रहस्यमयी उल्टी गिनती का सच | भाग 2",
       "video_id": null
     }
   ]
